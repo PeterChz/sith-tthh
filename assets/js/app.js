@@ -210,7 +210,7 @@
   function avisoInicio() {
     const role = getRole();
     if (document.body.dataset.shell === 'none' || ROLES[role].home.replace('.html','') !== location.pathname.split('/').pop().replace('.html','')) return;
-    if (sessionStorage.getItem('sith-aviso-' + role)) return;
+    if (sessionStorage.getItem('sith-aviso-' + role) || new URLSearchParams(location.search).get('aviso') === '0') return;
     sessionStorage.setItem('sith-aviso-' + role, '1');
     const [tt, items] = AVISO[role];
     const m = document.createElement('div'); m.className = 'modal-bg open'; m.id = 'm-aviso';
