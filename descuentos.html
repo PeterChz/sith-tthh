@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Descuentos y anticipos · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="descuentos" data-ruta="Nómina / Descuentos y anticipos" data-role="th">
+<main class="content">
+  <div class="page-head"><div class="ttl"><h1>Descuentos y anticipos</h1><p>Carga masiva por archivo, cuotas mensuales para valores diferidos, suspensión temporal y anticipos de remuneración</p></div>
+    <button class="btn out" data-toast="Descargando plantilla_descuentos.xlsx"><i data-i="descargar"></i>Plantilla</button><button class="btn pri" data-modal="m-carga"><i data-i="subir"></i>Cargar archivo</button></div>
+  <div class="kpis">
+    <div class="kpi roj"><span class="ic"><i data-i="tabla"></i></span><div><div class="small muted">Descuentos del mes</div><div class="v">$ 3.912</div><div class="d">186 registros · 2 archivos</div></div></div>
+    <div class="kpi azul"><span class="ic"><i data-i="calendario"></i></span><div><div class="small muted">Valores diferidos activos</div><div class="v">27</div><div class="d">Cuotas mensuales automáticas</div></div></div>
+    <div class="kpi nar"><span class="ic"><i data-i="reloj"></i></span><div><div class="small muted">Descuentos suspendidos</div><div class="v">2</div><div class="d">Esperando reintegro</div></div></div>
+    <div class="kpi"><span class="ic"><i data-i="billetera"></i></span><div><div class="small muted">Anticipos (nov)</div><div class="v">5</div><div class="d">$ 1.840 · aprueba el Jefe de TH</div></div></div>
+  </div>
+  <div class="card">
+    <div class="tabs" data-tabs="d"><button class="on" data-tab="c">Cargas por archivo</button><button data-tab="f">Valores diferidos</button><button data-tab="s">Suspensiones (2)</button><button data-tab="a">Anticipos</button></div>
+    <div class="tab-panel on" data-group="d" data-tab="c"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Archivo</th><th>Concepto</th><th>Periodo</th><th class="r">Registros</th><th class="r">Válidos</th><th class="r">Con error</th><th class="r">Total</th><th>Estado</th><th></th></tr></thead><tbody>
+      <tr><td class="b">descuentos_asociacion_nov.xlsx</td><td>Aporte a la asociación</td><td>Noviembre 2026</td><td class="r">142</td><td class="r">142</td><td class="r">0</td><td class="r">$ 1.420,00</td><td><span class="badge ok">Aplicado</span></td><td><div class="acts"><button class="act"><i data-i="ojo"></i></button></div></td></tr>
+      <tr><td class="b">consumos_comisariato_nov.xlsx</td><td>Consumos en convenios</td><td>Noviembre 2026</td><td class="r">46</td><td class="r">44</td><td class="r">2</td><td class="r">$ 2.492,00</td><td><span class="badge warn">Revisar 2 filas</span></td><td><div class="acts"><button class="act" data-modal="m-err"><i data-i="alerta"></i></button></div></td></tr></tbody></table></div></div>
+    <div class="tab-panel" data-group="d" data-tab="f"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Colaborador</th><th>Concepto</th><th class="r">Valor total</th><th class="r">Cuotas</th><th class="r">Pagadas</th><th class="r">Cuota mensual</th><th>Siguiente</th></tr></thead><tbody>
+      <tr><td class="b">Gabriela Pozo</td><td>Equipo de cómputo (convenio)</td><td class="r">$ 600,00</td><td class="r">6</td><td class="r">2</td><td class="r">$ 100,00</td><td>Noviembre</td></tr>
+      <tr><td class="b">Kevin Castro</td><td>Valor por reintegrar</td><td class="r">$ 240,00</td><td class="r">4</td><td class="r">1</td><td class="r">$ 60,00</td><td>Noviembre</td></tr>
+      <tr><td class="b">Rosa Quelal</td><td>Uniformes</td><td class="r">$ 180,00</td><td class="r">3</td><td class="r">0</td><td class="r">$ 60,00</td><td>Diciembre</td></tr></tbody></table></div></div>
+    <div class="tab-panel" data-group="d" data-tab="s">
+      <div class="note"><i data-i="info"></i><span class="f1">Cuando existe autorización para mantener el pago completo mientras llega un reintegro (por ejemplo, del IESS), el descuento se suspende por un periodo controlado y queda registrada la decisión.</span></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Colaborador</th><th>Descuento</th><th>Suspendido desde</th><th>Hasta</th><th>Autorizó</th><th>Decisión al vencer</th><th></th></tr></thead><tbody>
+        <tr><td class="b">Teresa Cuasapaz</td><td>Días de reposo (subsidio IESS)</td><td>Noviembre 2026</td><td>Enero 2027</td><td>Jefe de TH</td><td>Descontar al recibir reintegro</td><td><button class="btn out sm" data-modal="m-sus">Editar</button></td></tr>
+        <tr><td class="b">Luis Enríquez</td><td>Días por accidente laboral</td><td>Noviembre 2026</td><td>Diciembre 2026</td><td>Jefe de TH</td><td>Por decidir</td><td><button class="btn out sm" data-modal="m-sus">Editar</button></td></tr></tbody></table></div></div>
+    <div class="tab-panel" data-group="d" data-tab="a">
+      <div class="note"><i data-i="info"></i><span class="f1">Anticipo de hasta el 10 % de la remuneración por cada mes restante del año, aprobado por el Jefe de Talento Humano.</span></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Colaborador</th><th class="r">Remuneración</th><th class="r">Meses restantes</th><th class="r">Máximo</th><th class="r">Solicitado</th><th class="r">Cuotas</th><th>Estado</th><th></th></tr></thead><tbody>
+        <tr><td class="b">Andrea Paspuel</td><td class="r">$ 1.150,00</td><td class="r">2</td><td class="r">$ 230,00</td><td class="r">$ 200,00</td><td class="r">2</td><td><span class="badge warn">Pendiente</span></td><td><div class="acts"><button class="act ok" data-toast="Anticipo aprobado · cuotas en nómina"><i data-i="check"></i></button><button class="act no" data-toast="Anticipo rechazado"><i data-i="cerrar"></i></button></div></td></tr>
+        <tr><td class="b">Jorge Imbaquingo</td><td class="r">$ 980,00</td><td class="r">2</td><td class="r">$ 196,00</td><td class="r">$ 196,00</td><td class="r">2</td><td><span class="badge ok">Aprobado</span></td><td></td></tr></tbody></table></div></div>
+  </div>
+</main>
+<div class="modal-bg" id="m-carga"><div class="modal"><div class="modal-h"><h2>Cargar descuentos por archivo</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="grid g2"><div class="fld"><label>Concepto <span class="req">*</span></label><div class="inp"><select><option>Consumos en convenios</option><option>Aporte a la asociación</option><option>Otros descuentos</option></select><i data-i="chevron"></i></div></div><div class="fld"><label>Periodo <span class="req">*</span></label><div class="inp"><select><option>Noviembre 2026</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld span2"><label class="chk"><input type="checkbox"> Diferir en cuotas mensuales</label></div></div>
+    <div class="upload"><i data-i="subir"></i><div class="b" style="color:var(--verde-o)">Arrastra el archivo Excel con código, cédula y valor</div><div class="small muted">Se validan cédulas, valores y colaboradores activos antes de aplicar</div></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Archivo validado · 46 registros listos"><i data-i="check"></i>Validar y cargar</button></div></div></div>
+<div class="modal-bg" id="m-err"><div class="modal sm"><div class="modal-h"><h2>Filas con error</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="list-item"><span class="ic-box err"><i data-i="alerta"></i></span><div class="f1"><div class="b">Fila 18</div><div class="small muted">Cédula no corresponde a un colaborador activo</div></div></div><div class="list-item"><span class="ic-box err"><i data-i="alerta"></i></span><div class="f1"><div class="b">Fila 33</div><div class="small muted">Valor vacío</div></div></div></div>
+  <div class="modal-f"><button class="btn out" data-close>Cerrar</button></div></div></div>
+<div class="modal-bg" id="m-sus"><div class="modal sm"><div class="modal-h"><h2>Suspensión temporal de descuento</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="grid g2"><div class="fld"><label>Desde</label><div class="inp"><input value="Noviembre 2026"></div></div><div class="fld"><label>Hasta</label><div class="inp"><input value="Enero 2027"></div></div></div>
+    <div class="fld"><label>Decisión al vencer <span class="req">*</span></label><div class="inp"><select><option>Descontar al recibir reintegro</option><option>Descontar en cuotas</option><option>No descontar (autorizado)</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld"><label>Autorización <span class="req">*</span></label><textarea class="ta">Autorizado por el Jefe de Talento Humano mientras llega el reintegro.</textarea></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Suspensión registrada en bitácora"><i data-i="check"></i>Guardar</button></div></div></div>
+<script src="assets/js/app.js"></script>
+</body></html>

@@ -5,15 +5,15 @@
     <a class="btn out" href="mis-solicitudes.html"><i data-i="lista"></i>Mis solicitudes</a></div>
   <div class="steps card" style="flex-direction:row">
     <div class="step cur"><span class="n">1</span><div class="tx"><div class="b">Solicitud</div><div class="small muted">Completa el formulario y adjunta el respaldo</div></div></div>
-    <div class="step"><span class="n">2</span><div class="tx"><div class="b">Jefe inmediato</div><div class="small muted">Aprueba o rechaza · plazo 24 h (configurable)</div></div></div>
-    <div class="step"><span class="n">3</span><div class="tx"><div class="b">Si vence el plazo</div><div class="small muted">Se escala a Talento Humano (configurable)</div></div></div>
-    <div class="step"><span class="n">4</span><div class="tx"><div class="b">En curso → Retornado</div><div class="small muted">Registras la hora real de regreso</div></div></div>
+    <div class="step"><span class="n">2</span><div class="tx"><div class="b">Jefe inmediato</div><div class="small muted">Aprueba o rechaza · plazo 48 h hábiles (configurable) con recordatorios</div></div></div>
+    <div class="step"><span class="n">3</span><div class="tx"><div class="b">Si vence el plazo</div><div class="small muted">Con saldo: aprobada por vencimiento · sin saldo: vencida sin saldo</div></div></div>
+    <div class="step"><span class="n">4</span><div class="tx"><div class="b">En curso → Retornado</div><div class="small muted">Puedes anular hasta 24 h después de la aprobación</div></div></div>
   </div>
   <div class="row as">
     <div class="card f1">
       <div class="card-h"><div class="ttl"><h3>Datos del permiso</h3><p>Los campos con * son obligatorios</p></div></div>
       <div class="grid g2">
-        <div class="fld span2"><label>Tipo de licencia o permiso <span class="req">*</span></label><div class="inp"><select><optgroup label="Licencias (sin cargo a vacaciones)"><option>Licencia médica</option><option>Calamidad doméstica</option><option>Licencia por maternidad</option><option>Licencia por paternidad</option><option>Licencia oficial</option></optgroup><optgroup label="Permisos con cargo a vacaciones"><option>Permiso particular</option><option>Permiso personal</option></optgroup></select><i data-i="chevron"></i></div></div>
+        <div class="fld span2"><label>Tipo de licencia o permiso <span class="req">*</span></label><div class="inp"><select><optgroup label="Licencias (sin cargo a vacaciones)"><option>Permiso médico interno (SIGSO)</option><option>Permiso médico externo</option><option>Calamidad doméstica</option><option>Licencia por maternidad</option><option>Licencia por paternidad</option><option>Licencia oficial</option></optgroup><optgroup label="Permisos con cargo a vacaciones"><option>Permiso particular</option><option>Permiso personal</option></optgroup></select><i data-i="chevron"></i></div></div>
         <div class="fld span2"><label>Modalidad</label><div class="seg"><button class="on" data-show=".por-horas" data-hide=".por-dias">Por horas</button><button data-show=".por-dias" data-hide=".por-horas">Por días</button></div></div>
         <div class="fld por-horas"><label>Fecha <span class="req">*</span></label><div class="inp"><input value="18/11/2026"><i data-i="calendario"></i></div></div>
         <div class="fld por-horas"><div class="row g12"><div class="fld"><label>Desde <span class="req">*</span></label><div class="inp"><input value="09:00"><i data-i="reloj"></i></div></div><div class="fld"><label>Hasta <span class="req">*</span></label><div class="inp"><input value="13:00"><i data-i="reloj"></i></div></div></div></div>
@@ -25,18 +25,20 @@
           <div class="upload"><i data-i="subir"></i><div class="b" style="color:var(--verde-o)">Arrastra o selecciona el justificativo (PDF o imagen)</div><div class="small muted">Obligatorio para permisos médicos y calamidad doméstica · máx. 5 MB</div></div></div>
       </div>
       <hr class="divider">
-      <div class="row je g8"><a class="btn gho" href="portal.html">Cancelar</a><button class="btn out" data-toast="Borrador guardado"><i data-i="check"></i>Guardar borrador</button><button class="btn pri" data-modal="m-ok"><i data-i="enviar"></i>Enviar solicitud</button></div>
+      <div class="note"><i data-i="info"></i><span class="f1 small"><b>Permiso por horas:</b> si termina antes del fin de tu jornada y no registras el retorno, el tiempo se calcula hasta el fin del horario. Si termina justo al fin de la jornada, no se espera retorno.</span></div>
+      <div class="row je g8"><a class="btn gho" href="portal.html">Cancelar</a><button class="btn out" data-toast="Borrador guardado"><i data-i="check"></i>Guardar borrador</button><button class="btn pri" data-modal="m-conf"><i data-i="enviar"></i>Revisar y enviar</button></div>
     </div>
     <div class="col" style="width:360px">
       <div class="card"><div class="card-h"><div class="ttl"><h3>Resumen</h3></div></div>
         <div class="kv"><span>Tiempo solicitado</span><span>4 horas</span></div>
         <div class="kv"><span>Aprobador 1</span><span>Carlos Benavides</span></div>
-        <div class="kv"><span>Si vence (24 h)</span><span>Escala a Talento Humano</span></div>
+        <div class="kv"><span>Plazo del jefe</span><span>48 h hábiles</span></div>
+        <div class="kv"><span>Si vence el plazo</span><span>Aprobada por vencimiento</span></div>
         <div class="kv"><span>Saldo de vacaciones</span><span>18,5 días</span></div>
         <div class="kv"><span>Permisos este mes</span><span>3 h</span></div>
       </div>
       <div class="card"><div class="card-h"><div class="ttl"><h3>Licencias y permisos</h3><p>Catálogo oficial por confirmar con Talento Humano (H-02)</p></div></div>
-        <div class="list-item"><span class="ic-box info"><i data-i="salud"></i></span><div class="f1"><div class="b">Licencia médica</div><div class="small muted">Sin cargo a vacaciones · certificado obligatorio</div></div></div>
+        <div class="list-item"><span class="ic-box info"><i data-i="salud"></i></span><div class="f1"><div class="b">Permiso médico</div><div class="small muted"><b>Interno</b> (emitido en SIGSO): aprobación automática, el jefe solo revisa · <b>Externo</b>: certificado en 48 h (configurable), valida la médica y autoriza el jefe · V-20</div></div></div>
         <div class="list-item"><span class="ic-box err"><i data-i="alerta"></i></span><div class="f1"><div class="b">Calamidad doméstica</div><div class="small muted">Licencia sin cargo · respaldo obligatorio</div></div></div>
         <div class="list-item"><span class="ic-box ok"><i data-i="usuarios"></i></span><div class="f1"><div class="b">Maternidad / Paternidad</div><div class="small muted">Licencia sin cargo a vacaciones</div></div></div>
         <div class="list-item"><span class="ic-box warn"><i data-i="reloj"></i></span><div class="f1"><div class="b">Particular / personal</div><div class="small muted">Con cargo a vacaciones</div></div></div>
@@ -44,9 +46,20 @@
     </div>
   </div>
 </main>
+<div class="modal-bg" id="m-conf"><div class="modal"><div class="modal-h"><h2>Confirma tu solicitud</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b">
+    <div class="note"><i data-i="info"></i><span class="f1">Revisa el tipo elegido y lo que implica antes de enviarlo a tu jefe inmediato.</span></div>
+    <div class="grid g3"><div class="kv" style="flex-direction:column"><span>Tipo</span><span style="text-align:left">Permiso médico externo</span></div><div class="kv" style="flex-direction:column"><span>Fecha y horario</span><span style="text-align:left">18/11/2026 · 09:00 – 13:00</span></div><div class="kv" style="flex-direction:column"><span>Tiempo</span><span style="text-align:left">4 horas</span></div></div>
+    <div class="section-t"><i data-i="alerta"></i>Consecuencias y requisitos</div>
+    <div class="list-item"><span class="ic-box warn"><i data-i="pdf"></i></span><div class="f1"><div class="b">Certificado médico obligatorio</div><div class="small muted">Tienes 48 h (configurable) para subirlo; la médica ocupacional lo valida y luego tu jefe lo autoriza.</div></div></div>
+    <div class="list-item"><span class="ic-box ok"><i data-i="calendario"></i></span><div class="f1"><div class="b">No se descuenta de vacaciones</div><div class="small muted">Si fuera un permiso personal, se descontaría de tu saldo (18,5 días).</div></div></div>
+    <div class="list-item"><span class="ic-box info"><i data-i="reloj"></i></span><div class="f1"><div class="b">Tu jefe tiene 48 h hábiles para responder</div><div class="small muted">Si no responde, la solicitud se procesa como <b>aprobada por vencimiento</b>.</div></div></div>
+    <div class="list-item"><span class="ic-box info"><i data-i="retorno"></i></span><div class="f1"><div class="b">Retorno</div><div class="small muted">Si no registras tu regreso, el tiempo se calcula hasta el fin de tu horario (17:00).</div></div></div>
+  </div>
+  <div class="modal-f"><button class="btn gho" data-close>Corregir</button><button class="btn pri" data-close data-modal="m-ok"><i data-i="enviar"></i>Confirmar y enviar</button></div></div></div>
 <div class="modal-bg" id="m-ok"><div class="modal sm"><div class="modal-b" style="align-items:center;text-align:center;padding:32px">
   <span class="ic-box ok" style="width:64px;height:64px;border-radius:50%"><i data-i="check" style=""></i></span>
-  <h2>Solicitud enviada</h2><p class="muted">La solicitud <b>N.º 50468</b> fue enviada a Carlos Benavides. Recibirás una notificación cuando sea revisada.</p>
+  <h2>Solicitud enviada</h2><p class="muted">La solicitud <b>N.º 50468</b> fue enviada a Carlos Benavides. Tiene 48 h hábiles para responder; recibirás una notificación con cada cambio.</p>
   <div class="row g8"><a class="btn out" href="portal.html">Ir a mi portal</a><a class="btn pri" href="mis-solicitudes.html">Ver mis solicitudes</a></div>
 </div></div></div>
 <script src="assets/js/app.js"></script>

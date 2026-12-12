@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relojes biométricos · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="biometricos" data-ruta="Asistencia / Relojes biométricos" data-role="th">
+<main class="content">
+  <div class="page-head"><div class="ttl"><h1>Monitoreo de relojes biométricos</h1><p>Conectividad y transmisión de marcaciones por agencia · integración por confirmar con TICs (T-05)</p></div>
+    <button class="btn out" data-toast="Sincronización solicitada a los 10 relojes"><i data-i="refrescar"></i>Sincronizar ahora</button></div>
+  <div class="note err"><i data-i="alerta"></i><span class="f1"><b>BIO-05 · Agencia Huaca</b> no transmite desde las 07:42. Las marcaciones de esa agencia pueden aparecer como omitidas hasta que se recupere la conexión.</span><button class="btn sm" style="background:#fff;color:var(--rojo)" data-toast="Aviso enviado a TICs">Avisar a TICs</button></div>
+  <div class="kpis">
+    <div class="kpi"><span class="ic"><i data-i="pulso"></i></span><div><div class="small muted">Relojes en línea</div><div class="v">9 / 10</div><div class="d">1 sin conexión</div></div></div>
+    <div class="kpi azul"><span class="ic"><i data-i="reloj"></i></span><div><div class="small muted">Última marcación recibida</div><div class="v">08:31</div><div class="d">Matriz Tulcán</div></div></div>
+    <div class="kpi nar"><span class="ic"><i data-i="refrescar"></i></span><div><div class="small muted">Retraso medio de transmisión</div><div class="v">28 min</div><div class="d">Marcas hasta 8:30 · reporte 9:00</div></div></div>
+    <div class="kpi"><span class="ic"><i data-i="huella"></i></span><div><div class="small muted">Marcaciones recibidas hoy</div><div class="v">463</div><div class="d">Entradas y salidas</div></div></div>
+  </div>
+  <div class="card">
+    <div class="card-h"><div class="ttl"><h3>Estado por reloj</h3><p>Se alerta a Talento Humano y a TICs cuando un reloj deja de transmitir (umbral configurable)</p></div></div>
+    <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Reloj</th><th>Agencia</th><th>Estado</th><th>Última transmisión</th><th class="r">Marcas hoy</th><th class="r">Retraso</th><th>Observación</th></tr></thead><tbody>
+      <tr><td class="b">BIO-01</td><td>Matriz Tulcán · planta baja</td><td><span class="badge ok">En línea</span></td><td>08:31</td><td class="r">112</td><td class="r">2 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-02</td><td>Matriz Tulcán · 2.º piso</td><td><span class="badge ok">En línea</span></td><td>08:29</td><td class="r">58</td><td class="r">3 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-03</td><td>Agencia Ibarra</td><td><span class="badge ok">En línea</span></td><td>08:27</td><td class="r">54</td><td class="r">5 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-04</td><td>Agencia El Ángel</td><td><span class="badge warn">Transmisión lenta</span></td><td>08:05</td><td class="r">31</td><td class="r">41 min</td><td>Revisión de red con TICs (SCRUM-19)</td></tr>
+      <tr class="hl-e"><td class="b">BIO-05</td><td>Agencia Huaca</td><td><span class="badge err">Sin conexión</span></td><td>07:42</td><td class="r">9</td><td class="r">—</td><td>Aviso enviado a TICs 08:00</td></tr>
+      <tr><td class="b">BIO-06</td><td>Agencia San Gabriel</td><td><span class="badge ok">En línea</span></td><td>08:30</td><td class="r">36</td><td class="r">4 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-07</td><td>Agencia Cayambe</td><td><span class="badge ok">En línea</span></td><td>08:28</td><td class="r">44</td><td class="r">3 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-08</td><td>Agencia Quito</td><td><span class="badge ok">En línea</span></td><td>08:30</td><td class="r">52</td><td class="r">2 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-09</td><td>Agencia Otavalo</td><td><span class="badge ok">En línea</span></td><td>08:26</td><td class="r">29</td><td class="r">6 min</td><td>—</td></tr>
+      <tr><td class="b">BIO-10</td><td>Agencia Sangolquí</td><td><span class="badge ok">En línea</span></td><td>08:24</td><td class="r">38</td><td class="r">7 min</td><td>—</td></tr>
+    </tbody></table></div>
+    <div class="small muted">Marca, modelo, SDK y formato del código biométrico por confirmar (T-05 · H-10 · configurable).</div>
+  </div>
+</main>
+<script src="assets/js/app.js"></script>
+</body></html>

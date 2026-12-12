@@ -1,28 +1,29 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mis vacaciones · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
 <body data-page="vacaciones" data-ruta="Autoservicio / Mis vacaciones">
 <main class="content">
-  <div class="page-head"><div class="ttl"><h1>Mis vacaciones</h1><p>Saldo en tiempo real · cálculo automático por antigüedad (15 días + 1 por año desde el 5.º año; tope configurable)</p></div>
+  <div class="page-head"><div class="ttl"><h1>Mis vacaciones</h1><p>Saldo en tiempo real · derecho anual: 15 días + 1 por año desde el 6.º año (máx. 15 adicionales) · el saldo acumulado no tiene tope · conteo en días calendario</p></div>
     <a class="btn out" href="reporte-vacaciones.html"><i data-i="pdf"></i>Mi saldo en PDF</a></div>
   <div class="kpis">
-    <div class="kpi"><span class="ic"><i data-i="calendario"></i></span><div><div class="small muted">Saldo disponible</div><div class="v">18,5 días</div><div class="d">Incluye 2 días adicionales por antigüedad</div></div></div>
-    <div class="kpi azul"><span class="ic"><i data-i="tendencia"></i></span><div><div class="small muted">Devengados 2026</div><div class="v">17 días</div><div class="d">1,42 días por mes</div></div></div>
+    <div class="kpi"><span class="ic"><i data-i="calendario"></i></span><div><div class="small muted">Saldo disponible</div><div class="v">18,5 días</div><div class="d">Saldo acumulado · sin tope</div></div></div>
+    <div class="kpi azul"><span class="ic"><i data-i="tendencia"></i></span><div><div class="small muted">Derecho anual</div><div class="v">17 días</div><div class="d">15 base + 2 por antigüedad</div></div></div>
     <div class="kpi nar"><span class="ic"><i data-i="check"></i></span><div><div class="small muted">Gozados 2026</div><div class="v">10 días</div><div class="d">+ 0,81 días por permisos imputados</div></div></div>
-    <div class="kpi roj"><span class="ic"><i data-i="alerta"></i></span><div><div class="small muted">Por caducar</div><div class="v">3,5 días</div><div class="d">Período 2023–2024 · vence 01/04/2027</div></div></div>
+    <div class="kpi roj"><span class="ic"><i data-i="tendencia"></i></span><div><div class="small muted">Adelanto máximo</div><div class="v">8 días</div><div class="d">50 % del derecho anual (base configurable · V-21)</div></div></div>
   </div>
   <div class="row as">
     <div class="card" style="width:420px">
-      <div class="card-h"><div class="ttl"><h3>Solicitar vacaciones</h3><p>Aprobación: jefe inmediato → Talento Humano</p></div></div>
+      <div class="card-h"><div class="ttl"><h3>Solicitar vacaciones</h3><p>Aprueba tu jefe inmediato → Talento Humano genera el formulario</p></div></div>
       <div class="grid g2">
         <div class="fld"><label>Desde <span class="req">*</span></label><div class="inp"><input value="02/12/2026"><i data-i="calendario"></i></div></div>
         <div class="fld"><label>Hasta <span class="req">*</span></label><div class="inp"><input value="06/12/2026"><i data-i="calendario"></i></div></div>
         <div class="fld span2"><label>Reemplazo durante tu ausencia</label><div class="inp"><select><option>Gabriela Pozo Arteaga</option></select><i data-i="chevron"></i></div></div>
         <div class="fld span2"><label>Observación</label><textarea class="ta" style="min-height:64px">Viaje familiar.</textarea></div>
       </div>
-      <div class="kv"><span>Días laborables solicitados</span><span>5</span></div>
+      <div class="fld span2"><label class="chk"><input type="checkbox"> Solicitar como adelanto de vacaciones (hasta 8 días · aprueban jefe y TH)</label></div>
+      <div class="kv"><span>Días calendario solicitados</span><span>5 (incluye sáb. y dom.)</span></div>
       <div class="kv"><span>Saldo después de la solicitud</span><span style="color:var(--verde-o)">13,5 días</span></div>
-      <div class="note warn"><i data-i="alerta"></i><span class="f1 small">2 compañeros de Negocios – Matriz tienen vacaciones en esas fechas. Tu jefe validará la cobertura.</span></div>
-      <div class="note"><i data-i="info"></i><span class="f1 small">No se permite adelanto de vacaciones (saldo negativo) · configurable.</span></div>
-      <button class="btn pri" style="justify-content:center" data-toast="Solicitud de vacaciones enviada"><i data-i="enviar"></i>Enviar solicitud</button>
+      <div class="note"><i data-i="info"></i><span class="f1 small">2 compañeros de Negocios – Matriz tienen vacaciones en esas fechas (informativo; no se exige un mínimo de personal).</span></div>
+      <div class="note"><i data-i="info"></i><span class="f1 small">Adelanto: hasta el 50 %, truncando decimales, con aprobación del jefe y de Talento Humano.</span></div>
+      <button class="btn pri" style="justify-content:center" data-toast="Solicitud enviada · tu jefe tiene 48 h hábiles"><i data-i="enviar"></i>Enviar solicitud</button>
     </div>
     <div class="col f1">
       <div class="card">

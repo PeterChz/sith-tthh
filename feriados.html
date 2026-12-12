@@ -1,0 +1,46 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calendario de feriados · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="feriados" data-ruta="Asistencia / Calendario de feriados" data-role="th">
+<main class="content">
+  <div class="page-head"><div class="ttl"><h1>Calendario de feriados</h1><p>Feriados nacionales y locales por agencia · los registra el Jefe de Talento Humano y se reflejan en la asistencia según el horario de cada trabajador</p></div>
+    <div class="fld" style="max-width:130px"><div class="inp"><select><option>2026</option><option>2027</option></select><i data-i="chevron"></i></div></div>
+    <button class="btn out"><i data-i="subir"></i>Cargar desde archivo</button><button class="btn pri" data-modal="m-fer"><i data-i="mas"></i>Nuevo feriado</button></div>
+  <div class="kpis">
+    <div class="kpi"><span class="ic"><i data-i="calendario"></i></span><div><div class="small muted">Feriados nacionales 2026</div><div class="v">11</div><div class="d">Todas las agencias</div></div></div>
+    <div class="kpi azul"><span class="ic"><i data-i="mapa"></i></span><div><div class="small muted">Feriados locales</div><div class="v">7</div><div class="d">Según cantón de la agencia</div></div></div>
+    <div class="kpi nar"><span class="ic"><i data-i="horasExtra"></i></span><div><div class="small muted">Trabajaron en feriado (2026)</div><div class="v">23</div><div class="d">Marcas enviadas a conciliación de horas extra</div></div></div>
+    <div class="kpi"><span class="ic"><i data-i="reloj"></i></span><div><div class="small muted">Próximo feriado</div><div class="v">25/12</div><div class="d">Navidad · nacional</div></div></div>
+  </div>
+  <div class="card">
+    <div class="tabs" data-tabs="f"><button class="on" data-tab="l">Listado</button><button data-tab="t">Trabajo en feriados</button></div>
+    <div class="tab-panel on" data-group="f" data-tab="l">
+      <div class="row ac g12"><div class="chips"><span class="chip on">Todos</span><span class="chip">Nacionales</span><span class="chip">Locales</span></div><span class="f1"></span><div class="fld" style="max-width:220px"><div class="inp"><select><option>Todas las agencias</option><option>Matriz Tulcán</option><option>Agencia Ibarra</option><option>Agencia Quito</option></select><i data-i="chevron"></i></div></div></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Fecha</th><th>Día</th><th>Descripción</th><th>Tipo</th><th>Agencias afectadas</th><th>Registró</th><th></th></tr></thead><tbody>
+        <tr><td class="b">02/11/2026</td><td>Lunes</td><td>Día de Difuntos</td><td><span class="badge ok">Nacional</span></td><td>Todas</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+        <tr><td class="b">03/11/2026</td><td>Martes</td><td>Independencia de Cuenca</td><td><span class="badge ok">Nacional</span></td><td>Todas</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+        <tr><td class="b">11/11/2026</td><td>Miércoles</td><td>Feriado local de ejemplo</td><td><span class="badge info">Local</span></td><td>Matriz Tulcán · Agencia Huaca</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+        <tr><td class="b">06/12/2026</td><td>Domingo</td><td>Fundación de Quito</td><td><span class="badge info">Local</span></td><td>Agencia Quito · Agencia Sangolquí</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+        <tr><td class="b">25/12/2026</td><td>Viernes</td><td>Navidad</td><td><span class="badge ok">Nacional</span></td><td>Todas</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+        <tr><td class="b">01/01/2027</td><td>Viernes</td><td>Año Nuevo</td><td><span class="badge ok">Nacional</span></td><td>Todas</td><td>Jefe de TH</td><td><div class="acts"><button class="act" data-modal="m-fer"><i data-i="editar"></i></button></div></td></tr>
+      </tbody></table></div>
+      <div class="note"><i data-i="info"></i><span class="f1 small">En un feriado no se esperan marcaciones. Si el horario del trabajador incluye ese día, la asistencia muestra la marca del sistema “Feriado”. Fechas y descripciones de ejemplo; la lista oficial la registra el Jefe de Talento Humano.</span></div>
+    </div>
+    <div class="tab-panel" data-group="f" data-tab="t">
+      <div class="note"><i data-i="horasExtra"></i><span class="f1">Si alguien trabaja en un feriado, sus marcaciones se conservan y pasan a la conciliación de horas extra.</span></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Feriado</th><th>Colaborador</th><th>Agencia</th><th>Marcaciones</th><th class="r">Horas</th><th>Horas extra</th></tr></thead><tbody>
+        <tr><td class="b">11/11/2026</td><td>Rosa Quelal</td><td>Agencia Huaca</td><td>08:02 · 12:10</td><td class="r">4,1</td><td><a class="badge warn" href="horas-extras.html">En conciliación</a></td></tr>
+        <tr><td class="b">02/11/2026</td><td>Jorge Imbaquingo</td><td>Agencia Cayambe</td><td>08:00 · 13:00</td><td class="r">5,0</td><td><span class="badge ok">Aprobadas (2 niveles)</span></td></tr>
+        <tr><td class="b">02/11/2026</td><td>Diana Cuastumal</td><td>Matriz Tulcán</td><td>09:00 · 12:30</td><td class="r">3,5</td><td><span class="badge ok">Aprobadas (2 niveles)</span></td></tr></tbody></table></div>
+    </div>
+  </div>
+</main>
+<div class="modal-bg" id="m-fer"><div class="modal"><div class="modal-h"><h2>Feriado</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="grid g2">
+    <div class="fld"><label>Fecha <span class="req">*</span></label><div class="inp"><input value="11/11/2026"><i data-i="calendario"></i></div></div>
+    <div class="fld"><label>Tipo <span class="req">*</span></label><div class="seg"><button>Nacional</button><button class="on">Local</button></div></div>
+    <div class="fld span2"><label>Descripción <span class="req">*</span></label><div class="inp"><input value="Feriado local de ejemplo"></div></div>
+    <div class="fld span2"><label>Agencias afectadas <span class="req">*</span></label>
+      <div class="chips" data-multi="1"><span class="chip on">Matriz Tulcán</span><span class="chip">Agencia Ibarra</span><span class="chip">Agencia El Ángel</span><span class="chip">Agencia San Gabriel</span><span class="chip on">Agencia Huaca</span><span class="chip">Agencia Cayambe</span><span class="chip">Agencia Quito</span><span class="chip">Agencia Otavalo</span><span class="chip">Agencia Sangolquí</span></div></div></div>
+    <div class="note"><i data-i="info"></i><span class="f1 small">Al guardar, la asistencia de esas agencias se recalcula según el horario de cada trabajador.</span></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Feriado guardado · asistencia recalculada"><i data-i="check"></i>Guardar</button></div></div></div>
+<script src="assets/js/app.js"></script>
+</body></html>

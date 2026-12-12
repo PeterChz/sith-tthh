@@ -8,7 +8,7 @@
   <div class="kpis">
     <a class="kpi" href="colaboradores.html"><span class="ic"><i data-i="usuarios"></i></span><div><div class="small muted">Colaboradores activos</div><div class="v">248</div><div class="d">+3 ingresos este mes</div></div></a>
     <a class="kpi azul" href="asistencia.html"><span class="ic"><i data-i="huella"></i></span><div><div class="small muted">Asistencia de hoy</div><div class="v">94,2 %</div><div class="d">231 de 245 marcaron entrada</div></div></a>
-    <a class="kpi nar" href="permisos.html"><span class="ic"><i data-i="documento"></i></span><div><div class="small muted">Solicitudes pendientes</div><div class="v">17</div><div class="d">9 permisos · 8 vacaciones</div></div></a>
+    <a class="kpi nar" href="permisos.html"><span class="ic"><i data-i="documento"></i></span><div><div class="small muted">Solicitudes pendientes (todo el personal)</div><div class="v">17</div><div class="d">9 permisos · 8 vacaciones · 5 por vencimiento</div></div></a>
     <a class="kpi roj" href="nomina.html"><span class="ic"><i data-i="billetera"></i></span><div><div class="small muted">Nómina noviembre</div><div class="v">$ 412.580</div><div class="d">Pre-cierre · 3 alertas</div></div></a>
   </div>
 
@@ -18,12 +18,17 @@
         <div class="legend"><span style="--c:var(--verde)">Puntual</span><span style="--c:var(--naranja)">Atraso</span><span style="--c:var(--rojo)">Ausente</span></div></div>
       <div class="chart-bars" id="chart"></div>
     </div>
-    <div class="card" style="width:400px">
-      <div class="card-h"><div class="ttl"><h3>Pendientes de aprobación</h3><p>Requieren tu revisión</p></div><a class="btn gho sm" href="permisos.html">Ver todo</a></div>
-      <a class="list-item" href="vacaciones-gestion.html"><span class="avatar v">AP</span><div class="f1"><div class="b">Andrea Paspuel</div><div class="small muted">Vacaciones · 5 días (2–6 dic)</div></div><span class="badge warn">Pendiente</span></a>
-      <a class="list-item" href="permisos.html"><span class="avatar">CB</span><div class="f1"><div class="b">Carlos Benavides</div><div class="small muted">Permiso médico · 4 h</div></div><span class="badge warn">Pendiente</span></a>
-      <a class="list-item" href="horas-extras.html"><span class="avatar n">DC</span><div class="f1"><div class="b">Diana Cuastumal</div><div class="small muted">Horas extras · 6 h (50 %)</div></div><span class="badge warn">Pendiente</span></a>
-      <a class="list-item" href="permisos.html"><span class="avatar vo">JI</span><div class="f1"><div class="b">Jorge Imbaquingo</div><div class="small muted">Calamidad doméstica · 2 días</div></div><span class="badge warn">Pendiente</span></a>
+    <div class="card" style="width:430px">
+      <div class="card-h"><div class="ttl"><h3>Pendientes por agencia</h3><p>Todo el personal · no incluye marcaciones propias</p></div><a class="btn gho sm" href="permisos.html">Ver todo</a></div>
+      <div class="tbl-wrap"><table class="tbl dense"><thead><tr><th>Agencia</th><th class="r">Perm.</th><th class="r">Vac.</th><th class="r">H.E.</th><th class="r">Omis.</th></tr></thead><tbody>
+        <tr><td class="b nowrap">Matriz</td><td class="r">3</td><td class="r">2</td><td class="r">1</td><td class="r">1</td></tr>
+        <tr><td class="b nowrap">Ibarra</td><td class="r">3</td><td class="r">2</td><td class="r">2</td><td class="r">1</td></tr>
+        <tr><td class="b nowrap">El Ángel</td><td class="r">0</td><td class="r">1</td><td class="r">0</td><td class="r">0</td></tr>
+        <tr><td class="b nowrap">San Gabriel</td><td class="r">1</td><td class="r">1</td><td class="r">0</td><td class="r">1</td></tr>
+        <tr><td class="b nowrap">Cayambe</td><td class="r">1</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+        <tr><td class="b nowrap">Quito</td><td class="r">1</td><td class="r">2</td><td class="r">0</td><td class="r">1</td></tr>
+        <tr style="background:var(--verde-c)"><td class="b">Total</td><td class="r b">9</td><td class="r b">8</td><td class="r b">3</td><td class="r b">4</td></tr>
+      </tbody></table></div>
     </div>
   </div>
 
@@ -41,11 +46,12 @@
     </div>
     <div class="card" style="width:400px">
       <div class="card-h"><div class="ttl"><h3>Alertas del sistema</h3><p>Generadas automáticamente</p></div></div>
-      <a class="list-item" href="inasistencias.html"><span class="ic-box err"><i data-i="alerta"></i></span><div class="f1"><div class="b">4 marcaciones omitidas</div><div class="small muted">Bloquean el cierre del período de asistencia</div></div></a>
+      <a class="list-item" href="inasistencias.html"><span class="ic-box err"><i data-i="alerta"></i></span><div class="f1"><div class="b">4 marcas omitidas sin justificar</div><div class="small muted">Cierre diario de hoy · el empleado justifica hasta las 12:00</div></div></a>
+      <a class="list-item" href="biometricos.html"><span class="ic-box err"><i data-i="pulso"></i></span><div class="f1"><div class="b">1 reloj biométrico sin conexión</div><div class="small muted">Agencia Huaca · última transmisión 07:42</div></div></a>
+      <a class="list-item" href="permisos.html"><span class="ic-box info"><i data-i="bandeja"></i></span><div class="f1"><div class="b">5 solicitudes aprobadas por vencimiento</div><div class="small muted">1 con marcación dentro del permiso</div></div></a>
       <a class="list-item" href="nomina.html"><span class="ic-box warn"><i data-i="billetera"></i></span><div class="f1"><div class="b">3 desviaciones de nómina &gt; 15 %</div><div class="small muted">Revisar antes del cierre definitivo</div></div></a>
       <a class="list-item" href="sigso.html"><span class="ic-box warn"><i data-i="salud"></i></span><div class="f1"><div class="b">6 exámenes ocupacionales por vencer</div><div class="small muted">SIGSO · próximos 30 días</div></div></a>
-      <a class="list-item" href="vinculacion.html"><span class="ic-box info"><i data-i="documento"></i></span><div class="f1"><div class="b">5 contratos eventuales por vencer</div><div class="small muted">Diciembre 2026</div></div></a>
-      <a class="list-item" href="patrimonio.html"><span class="ic-box info"><i data-i="casa"></i></span><div class="f1"><div class="b">12 declaraciones patrimoniales pendientes</div><div class="small muted">Plazo: 30 de noviembre</div></div></a>
+            <a class="list-item" href="patrimonio.html"><span class="ic-box info"><i data-i="casa"></i></span><div class="f1"><div class="b">12 declaraciones patrimoniales pendientes</div><div class="small muted">Plazo: 30 de noviembre</div></div></a>
     </div>
   </div>
 </main>

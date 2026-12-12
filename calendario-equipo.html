@@ -1,27 +1,27 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calendario de vacaciones · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
 <body data-page="calendario" data-ruta="Mi equipo / Calendario de vacaciones" data-role="jefe">
 <main class="content">
-  <div class="page-head"><div class="ttl"><h1>Calendario de vacaciones del equipo</h1><p>Agencia Ibarra · evita el cruce de vacaciones en cargos críticos</p></div>
+  <div class="page-head"><div class="ttl"><h1>Calendario de vacaciones del equipo</h1><p>Agencia Ibarra · vista informativa para planificar · no se exige un mínimo de personal</p></div>
     <div class="seg" style="width:220px"><button>Semana</button><button class="on">Mes</button><button>Año</button></div>
     <button class="btn out"><i data-i="chevronL"></i></button><button class="btn out">Diciembre 2026</button><button class="btn out"><i data-i="chevronR"></i></button></div>
-  <div class="note warn"><i data-i="alerta"></i><span class="f1">Cruce detectado del 21 al 23 de diciembre: 2 de 3 cajeros estarían ausentes. El mínimo operativo definido para Cajas es 2 personas.</span></div>
+  <div class="note"><i data-i="info"></i><span class="f1">Del 21 al 23 de diciembre coinciden 2 personas de Cajas. Es solo informativo: la cooperativa no exige un mínimo de personal.</span></div>
   <div class="card">
     <div class="card-h"><div class="ttl"><h3>Diciembre 2026</h3><p>14 colaboradores · 5 con vacaciones programadas</p></div>
-      <div class="legend"><span style="--c:var(--verde)">Aprobadas</span><span style="--c:var(--naranja)">Pendientes</span><span style="--c:var(--rojo)">Cruce crítico</span></div></div>
+      <div class="legend"><span style="--c:var(--verde)">Aprobadas</span><span style="--c:var(--naranja)">Pendientes</span><span style="--c:var(--rojo)">Coinciden</span></div></div>
     <div class="gantt" id="g"></div>
   </div>
   <div class="row">
     <div class="card f1"><div class="card-h"><div class="ttl"><h3>Saldos del equipo</h3></div></div>
       <div class="tbl-wrap"><table class="tbl dense"><thead><tr><th>Colaborador</th><th>Cargo</th><th class="r">Saldo</th><th class="r">Programado</th><th>Situación</th></tr></thead><tbody>
         <tr><td class="b">Camila Rosales</td><td>Operadora de Call Center</td><td class="r">9,5</td><td class="r">0</td><td><span class="badge ok">Normal</span></td></tr>
-        <tr><td class="b">Mateo Villota</td><td>Técnico en SSO</td><td class="r">31,0</td><td class="r">5</td><td><span class="badge err">Acumulado &gt; 30</span></td></tr>
+        <tr><td class="b">Mateo Villota</td><td>Técnico en SSO</td><td class="r">31,0</td><td class="r">5</td><td><span class="badge warn">Acumulado &gt; 30</span></td></tr>
         <tr><td class="b">Valeria Cando</td><td>Asistente de TH</td><td class="r">16,0</td><td class="r">8</td><td><span class="badge warn">Pendiente aprobación</span></td></tr>
         <tr><td class="b">Gabriela Pozo</td><td>Asesora de Captaciones</td><td class="r">12,0</td><td class="r">3</td><td><span class="badge ok">Normal</span></td></tr>
       </tbody></table></div></div>
-    <div class="card" style="width:380px"><div class="card-h"><div class="ttl"><h3>Reglas de planificación</h3></div></div>
-      <div class="list-item"><span class="ic-box info"><i data-i="usuarios"></i></span><div class="f1 small">Mínimo 2 cajeros por agencia en horario de atención.</div></div>
-      <div class="list-item"><span class="ic-box info"><i data-i="calendario"></i></span><div class="f1 small">Saldos mayores a 30 días deben programarse en el trimestre.</div></div>
-      <div class="list-item"><span class="ic-box info"><i data-i="escudo"></i></span><div class="f1 small">Jefaturas no pueden coincidir con su reemplazo designado.</div></div>
+    <div class="card" style="width:380px"><div class="card-h"><div class="ttl"><h3>Reglas de vacaciones</h3></div></div>
+      <div class="list-item"><span class="ic-box info"><i data-i="usuarios"></i></span><div class="f1 small">Sin mínimo de personal: el calendario es informativo.</div></div>
+      <div class="list-item"><span class="ic-box info"><i data-i="calendario"></i></span><div class="f1 small">Derecho anual: 15 días + 1 por año desde el 6.º (máx. 15 adicionales); el saldo no tiene tope.</div></div>
+      <div class="list-item"><span class="ic-box info"><i data-i="escudo"></i></span><div class="f1 small">Adelanto hasta el 50 % con aprobación del jefe y de Talento Humano.</div></div>
     </div>
   </div>
 </main>

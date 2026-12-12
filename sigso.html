@@ -12,7 +12,7 @@
   </div>
   <div class="row as">
     <div class="card f1">
-      <div class="tabs" data-tabs="s"><button class="on" data-tab="ex">Exámenes y evaluaciones</button><button data-tab="hc">Historia clínica</button><button data-tab="vi">Vigilancia epidemiológica</button><button data-tab="au">Ausentismo médico</button></div>
+      <div class="tabs" data-tabs="s"><button class="on" data-tab="ex">Exámenes y evaluaciones</button><button data-tab="hc">Historia clínica</button><button data-tab="vi">Vigilancia epidemiológica</button><button data-tab="rp">Reposos y certificados (3)</button><button data-tab="au">Ausentismo médico</button></div>
       <div class="tab-panel on" data-group="s" data-tab="ex"><div class="chips"><span class="chip on">Todas</span><span class="chip">Pre-ocupacional</span><span class="chip">Periódica</span><span class="chip">Reintegro</span><span class="chip">Retiro</span></div>
         <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Colaborador</th><th>Tipo</th><th>Última evaluación</th><th>Próxima</th><th>Aptitud</th><th>Estado</th><th></th></tr></thead><tbody>
           <tr class="hl-w"><td class="b">Luis Enríquez</td><td>Periódica</td><td>2025-11-28</td><td>2026-11-28</td><td><span class="badge ok">Apto</span></td><td><span class="badge warn">Vence en 15 d</span></td><td><div class="acts"><button class="act" data-modal="m-ev"><i data-i="editar"></i></button></div></td></tr>
@@ -22,7 +22,17 @@
           <tr><td class="b">Fernando Rosero</td><td>Retiro</td><td>2026-11-12</td><td>—</td><td><span class="badge info">Con observación</span></td><td><span class="badge ok">Completada</span></td><td><div class="acts"><button class="act" data-modal="m-ev"><i data-i="editar"></i></button></div></td></tr></tbody></table></div></div>
       <div class="tab-panel" data-group="s" data-tab="hc"><div class="empty"><span class="ic-box err" style="margin:0 auto 10px;width:48px;height:48px"><i data-i="candado"></i></span><div class="b">Acceso restringido</div><div class="small">La historia clínica ocupacional solo está disponible para el perfil Médico Ocupacional.</div></div></div>
       <div class="tab-panel" data-group="s" data-tab="vi"><div class="tbl-wrap"><table class="tbl dense"><thead><tr><th>Programa</th><th class="r">Personas</th><th>Responsable</th><th>Estado</th></tr></thead><tbody><tr><td class="b">Riesgo ergonómico (PVD)</td><td class="r">12</td><td>Médico ocupacional</td><td><span class="badge ok">Activo</span></td></tr><tr><td class="b">Riesgo psicosocial</td><td class="r">6</td><td>Psicóloga TH</td><td><span class="badge ok">Activo</span></td></tr></tbody></table></div></div>
-      <div class="tab-panel" data-group="s" data-tab="au"><div class="note ok"><i data-i="check"></i><span class="f1">Integración automática con Novedades: los certificados médicos aprobados se registran como ausentismo.</span></div></div>
+      <div class="tab-panel" data-group="s" data-tab="rp">
+        <div class="note"><i data-i="info"></i><span class="f1">La médica ocupacional gestiona los reposos y valida los certificados externos. Talento Humano consulta esta información para revisión, nómina y coordinación con Contabilidad. Los permisos médicos internos emitidos aquí se aprueban automáticamente y el jefe solo los revisa.</span></div>
+        <div class="tbl-wrap"><table class="tbl dense"><thead><tr><th>Colaborador</th><th>Tipo</th><th>Origen</th><th>Periodo</th><th>Certificado</th><th>Estado</th><th></th></tr></thead><tbody>
+          <tr><td class="b">Andrea Paspuel</td><td>Permiso médico</td><td>Externo</td><td>18/11 · 4 h</td><td>Plazo hasta 20/11 (48 h)</td><td><span class="badge warn">Esperando certificado</span></td><td></td></tr>
+          <tr><td class="b">Camila Rosales</td><td>Permiso médico</td><td>Externo</td><td>13/11 · 4 h</td><td><a style="color:var(--azul)" href="#">certificado.pdf</a></td><td><span class="badge warn">Por validar</span></td><td><div class="acts"><button class="act ok" data-toast="Certificado validado · pasa al jefe para autorizar"><i data-i="check"></i></button><button class="act no" data-toast="Certificado observado"><i data-i="cerrar"></i></button></div></td></tr>
+          <tr><td class="b">Ana Villarreal</td><td>Permiso médico</td><td>Interno (SIGSO)</td><td>13/11 · 2 h</td><td>Emitido en consultorio</td><td><span class="badge ok">Aprobado automático</span></td><td></td></tr>
+          <tr><td class="b">Teresa Cuasapaz</td><td>Reposo médico</td><td>Externo (IESS)</td><td>28/10 – 27/11/2026</td><td><a style="color:var(--azul)" href="#">certificado_iess.pdf</a></td><td><span class="badge info">En curso · cruza dos meses</span></td><td></td></tr>
+          <tr><td class="b">Luis Enríquez</td><td>Accidente laboral</td><td>Interno</td><td>20/11 – 04/12/2026</td><td>Informe de accidente</td><td><span class="badge info">En curso</span></td><td></td></tr>
+        </tbody></table></div>
+        <div class="small muted">Plazo del certificado externo y su validación: por confirmar con Talento Humano (V-20 · configurable).</div></div>
+      <div class="tab-panel" data-group="s" data-tab="au"><div class="note ok"><i data-i="check"></i><span class="f1">Integración automática con Novedades: los certificados médicos validados se registran como ausentismo y los reposos pasan a nómina distribuidos por periodo.</span></div></div>
     </div>
     <div class="col" style="width:330px">
       <div class="card"><div class="card-h"><div class="ttl"><h3>Ausentismo por causa</h3><p>Noviembre 2026</p></div></div>

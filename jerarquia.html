@@ -1,0 +1,58 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cargos y aprobaciones · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="jerarquia" data-ruta="Administración / Cargos y aprobaciones" data-role="th">
+<main class="content">
+  <div class="page-head"><div class="ttl"><h1>Cargos y jerarquía de aprobación</h1><p>A quién reporta cada cargo, quién aprueba sus solicitudes y qué cargos tienen aprobación automática</p></div>
+    <button class="btn out"><i data-i="subir"></i>Cargar relación de cargos</button><button class="btn out" data-modal="m-jefe"><i data-i="usuarios"></i>Cambiar jefe de equipo</button><button class="btn pri" data-modal="m-cargo"><i data-i="mas"></i>Nuevo cargo</button></div>
+  <div class="note warn"><i data-i="alerta"></i><span class="f1">La relación oficial de cargos y jefes inmediatos la entregará la Jefatura de Talento Humano (H-01 · SCRUM-107). Mientras tanto, la jerarquía es <b>configurable</b> y los datos de esta pantalla son de ejemplo.</span></div>
+
+  <div class="card"><div class="card-h"><div class="ttl"><h3>Niveles de aprobación</h3><p>Se aplican según el nivel del cargo de quien solicita</p></div></div>
+    <div class="grid g4">
+      <div class="card" style="background:var(--verde-c);border:0"><div class="lbl">Nivel 1</div><div class="b">Empleado</div><div class="small muted">Aprueba su <b>jefe inmediato</b></div></div>
+      <div class="card" style="background:#E3F1FB;border:0"><div class="lbl">Nivel 2</div><div class="b">Jefatura de agencia o departamento</div><div class="small muted">Aprueba un <b>director</b></div></div>
+      <div class="card" style="background:#FFF3E0;border:0"><div class="lbl">Nivel 3</div><div class="b">Director</div><div class="small muted">Aprueba <b>Gerencia</b></div></div>
+      <div class="card" style="background:#F1F3F2;border:0"><div class="lbl">Especial</div><div class="b">Aprobación automática</div><div class="small muted">Cargos definidos · se registra sin autorización previa</div></div>
+    </div>
+    <div class="note"><i data-i="info"></i><span class="f1 small">No hay suplente automático: si el jefe se ausenta, Talento Humano cambia el jefe del equipo y el cambio queda en la bitácora.</span></div>
+  </div>
+
+  <div class="card">
+    <div class="tabs" data-tabs="j"><button class="on" data-tab="c">Cargos (96)</button><button data-tab="e">Equipos y jefes</button><button data-tab="h">Cambios de jefe</button></div>
+    <div class="row ac g12"><div class="chips"><span class="chip on">Todos</span><span class="chip">Aprobación automática</span><span class="chip">Personal de confianza</span><span class="chip">Sin jefe asignado</span></div><span class="f1"></span><div class="fld" style="max-width:220px"><div class="inp"><select><option>Todas las agencias</option><option>Matriz Tulcán</option><option>Agencia Ibarra</option></select><i data-i="chevron"></i></div></div></div>
+    <div class="tab-panel on" data-group="j" data-tab="c"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Cargo</th><th>Departamento / agencia</th><th>Nivel</th><th>Reporta a (cargo)</th><th>Aprobador actual</th><th class="c">Aprobación automática</th><th class="c">Confianza</th><th></th></tr></thead><tbody>
+      <tr><td class="b">Oficial de Negocios</td><td>Negocios · Matriz Tulcán</td><td><span class="badge ok">1 · Empleado</span></td><td>Jefe de Negocios Matriz</td><td>Marcela Ortiz</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Cajero/a</td><td>Operaciones · Agencia Ibarra</td><td><span class="badge ok">1 · Empleado</span></td><td>Jefe de Agencia Ibarra</td><td>Carlos Benavides</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Operadora de Call Center</td><td>Negocios · Agencia Ibarra</td><td><span class="badge ok">1 · Empleado</span></td><td>Jefe de Agencia Ibarra</td><td>Carlos Benavides</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Jefe de Agencia Ibarra</td><td>Agencias · Agencia Ibarra</td><td><span class="badge info">2 · Jefatura</span></td><td>Director de Negocios</td><td>Patricio Narváez</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch on"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Jefe de Talento Humano</td><td>Talento Humano · Matriz</td><td><span class="badge info">2 · Jefatura</span></td><td>Director Administrativo</td><td>Rosa Chalá</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch on"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Director de Negocios</td><td>Dirección de Negocios · Matriz</td><td><span class="badge warn">3 · Director</span></td><td>Gerencia General</td><td>Gerente General</td><td class="c"><span class="switch on"></span></td><td class="c"><span class="switch on"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr><td class="b">Director Administrativo</td><td>Dirección Administrativa · Matriz</td><td><span class="badge warn">3 · Director</span></td><td>Gerencia General</td><td>Gerente General</td><td class="c"><span class="switch on"></span></td><td class="c"><span class="switch on"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+      <tr class="hl-e"><td class="b">Asesor/a de Inversiones</td><td>Captaciones · Agencia Quito</td><td><span class="badge ok">1 · Empleado</span></td><td><span class="badge err">Sin definir</span></td><td class="muted">—</td><td class="c"><span class="switch"></span></td><td class="c"><span class="switch"></span></td><td><div class="acts"><button class="act" data-modal="m-cargo"><i data-i="editar"></i></button></div></td></tr>
+    </tbody></table></div></div>
+    <div class="tab-panel" data-group="j" data-tab="e"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Equipo</th><th>Agencia</th><th class="r">Integrantes</th><th>Jefe inmediato</th><th>Desde</th><th></th></tr></thead><tbody>
+      <tr><td class="b">Agencia Ibarra</td><td>Agencia Ibarra</td><td class="r">14</td><td>Carlos Benavides</td><td>01/03/2024</td><td><button class="btn out sm" data-modal="m-jefe">Cambiar jefe</button></td></tr>
+      <tr><td class="b">Negocios Matriz</td><td>Matriz Tulcán</td><td class="r">22</td><td>Marcela Ortiz</td><td>15/01/2025</td><td><button class="btn out sm" data-modal="m-jefe">Cambiar jefe</button></td></tr>
+      <tr><td class="b">Talento Humano</td><td>Matriz Tulcán</td><td class="r">5</td><td>Rosa Chalá</td><td>02/05/2023</td><td><button class="btn out sm" data-modal="m-jefe">Cambiar jefe</button></td></tr>
+      <tr><td class="b">Agencia Cayambe</td><td>Agencia Cayambe</td><td class="r">26</td><td>Diego Montenegro</td><td>10/08/2025</td><td><button class="btn out sm" data-modal="m-jefe">Cambiar jefe</button></td></tr></tbody></table></div></div>
+    <div class="tab-panel" data-group="j" data-tab="h"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Fecha</th><th>Equipo</th><th>Jefe anterior</th><th>Jefe nuevo</th><th>Motivo</th><th>Registró</th></tr></thead><tbody>
+      <tr><td>04/11/2026</td><td>Agencia Quito</td><td>Hernán Rivera</td><td>Lorena Tapia</td><td>Vacaciones del jefe (04/11 – 15/11)</td><td>Lucía Andrade</td></tr>
+      <tr><td>16/11/2026</td><td>Agencia Quito</td><td>Lorena Tapia</td><td>Hernán Rivera</td><td>Retorno del jefe titular</td><td>Lucía Andrade</td></tr></tbody></table></div></div>
+  </div>
+</main>
+<div class="modal-bg" id="m-cargo"><div class="modal"><div class="modal-h"><h2>Cargo</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="grid g2">
+    <div class="fld"><label>Cargo <span class="req">*</span></label><div class="inp"><input value="Cajero/a"></div></div>
+    <div class="fld"><label>Departamento <span class="req">*</span></label><div class="inp"><select><option>Operaciones</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld"><label>Agencia (centro de costo) <span class="req">*</span></label><div class="inp"><select><option>Agencia Ibarra</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld"><label>Nivel de aprobación <span class="req">*</span></label><div class="inp"><select><option>1 · Empleado → jefe inmediato</option><option>2 · Jefatura → director</option><option>3 · Director → Gerencia</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld span2"><label>Reporta a (cargo del jefe inmediato) <span class="req">*</span></label><div class="inp"><select><option>Jefe de Agencia Ibarra</option></select><i data-i="chevron"></i></div></div></div>
+    <div class="grid g2"><label class="chk"><input type="checkbox"> Aprobación automática (sin autorización previa)</label><label class="chk"><input type="checkbox"> Personal de confianza (1 marcación diaria)</label></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Cargo guardado · registrado en bitácora"><i data-i="check"></i>Guardar</button></div></div></div>
+<div class="modal-bg" id="m-jefe"><div class="modal sm"><div class="modal-h"><h2>Cambiar jefe del equipo</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="fld"><label>Equipo</label><div class="inp ro"><input value="Agencia Ibarra · 14 integrantes" readonly></div></div>
+    <div class="fld"><label>Nuevo jefe inmediato <span class="req">*</span></label><div class="inp"><input value="Buscar colaborador"><i data-i="buscar"></i></div></div>
+    <div class="grid g2"><div class="fld"><label>Desde <span class="req">*</span></label><div class="inp"><input value="16/11/2026"><i data-i="calendario"></i></div></div><div class="fld"><label>Hasta (opcional)</label><div class="inp"><input value="27/11/2026"><i data-i="calendario"></i></div></div></div>
+    <div class="fld"><label>Motivo <span class="req">*</span></label><textarea class="ta">Vacaciones del jefe titular.</textarea></div>
+    <div class="note"><i data-i="info"></i><span class="f1 small">Las solicitudes pendientes del equipo pasan al nuevo jefe con el plazo que les quede.</span></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Jefe del equipo actualizado · se notificó al equipo"><i data-i="check"></i>Guardar</button></div></div></div>
+<script src="assets/js/app.js"></script>
+</body></html>

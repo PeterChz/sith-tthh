@@ -1,9 +1,10 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patrimonio · SITH Coop Tulcán</title><link rel="stylesheet" href="assets/css/styles.css"></head>
 <body data-page="patrimonio" data-ruta="Gestión de personal / Información patrimonial">
 <main class="content">
-  <div class="page-head"><div class="ttl"><h1>Declaración patrimonial</h1><p>Andrea Paspuel Rosero · período 2026 · insumo para transparencia y control interno</p></div>
+  <div class="page-head"><div class="ttl"><h1>Declaración patrimonial</h1><p>Andrea Paspuel Rosero · declaración 2026 · puedes actualizarla cada vez que cambie tu patrimonio, no solo una vez al año</p></div>
     <a class="btn out" href="reporte-patrimonial.html"><i data-i="pdf"></i>Generar PDF</a><button class="btn out" data-toast="Borrador guardado"><i data-i="check"></i>Grabar</button><button class="btn pri" data-modal="m-jur"><i data-i="firma"></i>Aceptar y enviar</button></div>
   <div class="note"><i data-i="candado"></i><span class="f1">Información patrimonial cifrada · acceso por rol · los cambios quedan en la bitácora (valor anterior y nuevo).</span></div>
+  <div class="note"><i data-i="info"></i><span class="f1">Al enviar una actualización se avisa a Talento Humano y debes adjuntar la documentación de respaldo. Última actualización: 14/06/2026 (venta de vehículo).</span><button class="btn sm out" data-modal="m-act">Registrar cambio</button></div>
   <div class="kpis">
     <div class="kpi"><span class="ic"><i data-i="tendencia"></i></span><div><div class="small muted">Total activos</div><div class="v">$ 96.400</div><div class="d">Bienes, inversiones y cuentas</div></div></div>
     <div class="kpi roj"><span class="ic"><i data-i="billetera"></i></span><div><div class="small muted">Total pasivos</div><div class="v">$ 38.250</div><div class="d">Hipotecario y consumo</div></div></div>
@@ -43,5 +44,10 @@
 <div class="modal-bg" id="m-jur"><div class="modal sm"><div class="modal-h"><h2>Declaración juramentada</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
   <div class="modal-b"><p>Declaro bajo juramento que la información registrada es verdadera y completa, y autorizo a la Cooperativa a verificarla conforme a sus políticas de control interno.</p><label class="chk"><input type="checkbox" checked> Acepto la declaración</label></div>
   <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Declaración aceptada y enviada a Talento Humano"><i data-i="firma"></i>Aceptar y enviar</button></div></div></div>
+<div class="modal-bg" id="m-act"><div class="modal sm"><div class="modal-h"><h2>Actualizar declaración</h2><button data-close class="act"><i data-i="cerrar"></i></button></div>
+  <div class="modal-b"><div class="fld"><label>Motivo del cambio <span class="req">*</span></label><div class="inp"><select><option>Compra o venta de un bien</option><option>Nuevo crédito o cancelación</option><option>Cambio en inversiones</option><option>Otro</option></select><i data-i="chevron"></i></div></div>
+    <div class="fld"><label>Detalle <span class="req">*</span></label><textarea class="ta">Cancelación anticipada del crédito de consumo.</textarea></div>
+    <div class="upload"><i data-i="subir"></i><div class="b" style="color:var(--verde-o)">Adjuntar respaldo</div><div class="small muted">Obligatorio · PDF o imagen</div></div></div>
+  <div class="modal-f"><button class="btn gho" data-close>Cancelar</button><button class="btn pri" data-toast="Actualización enviada · se avisó a Talento Humano"><i data-i="enviar"></i>Enviar</button></div></div></div>
 <script src="assets/js/app.js"></script>
 </body></html>

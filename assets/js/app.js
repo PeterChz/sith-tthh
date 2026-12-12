@@ -81,22 +81,22 @@
     th: [
       ['General', [['dashboard','Dashboard','dashboard.html','dashboard'],['portal','Mi portal','portal.html','persona']]],
       ['Gestión de personal', [['colaboradores','Colaboradores','colaboradores.html','usuarios'],['vinculacion','Vinculación laboral','vinculacion.html','maleta'],['vinculados','Vinculados','vinculados.html','enlace'],['acciones','Acciones de personal','acciones-personal.html','firma'],['patrimonio','Patrimonio','patrimonio.html','casa'],['capacitaciones','Capacitaciones','capacitaciones.html','libro'],['evaluacion','Evaluación de desempeño','evaluacion.html','medalla','En espera']]],
-      ['Asistencia', [['asistencia','Consulta de asistencia','asistencia.html','reloj'],['marcaciones','Marcaciones reales','marcaciones.html','huella'],['inasistencias','Inasistencias','inasistencias.html','alerta',4],['horas','Horas extras','horas-extras.html','horasExtra']]],
+      ['Asistencia', [['asistencia','Consulta y cierre diario','asistencia.html','reloj'],['marcaciones','Marcaciones reales','marcaciones.html','huella'],['inasistencias','Ausencias y marcas omitidas','inasistencias.html','alerta',4],['horas','Horas extras','horas-extras.html','horasExtra'],['feriados','Calendario de feriados','feriados.html','calendario'],['biometricos','Relojes biométricos','biometricos.html','pulso',1]]],
       ['Novedades', [['permisos','Permisos y licencias','permisos.html','documento',9],['vacgest','Saldos de vacaciones','vacaciones-gestion.html','calendario'],['retornos','Control de retornos','retornos.html','retorno']]],
-      ['Nómina', [['nomina','Cálculo de nómina','nomina.html','billetera'],['acreditacion','Acreditación y roles','acreditacion.html','banco']]],
+      ['Nómina', [['nomina','Cálculo de nómina','nomina.html','billetera'],['descuentos','Descuentos y anticipos','descuentos.html','tabla'],['acreditacion','Acreditación y roles','acreditacion.html','banco']]],
       ['Salud y seguridad', [['sigso','SIGSO · Salud ocupacional','sigso.html','salud'],['contratistas','Contratistas (ATS)','contratistas.html','casco']]],
       ['Reportes', [['reportes','Centro de reportes','reportes.html','reportes']]],
-      ['Administración', [['catalogos','Catálogos','catalogos.html','catalogo'],['usuarios','Usuarios y perfiles','usuarios.html','escudo'],['bitacora','Bitácora de auditoría','bitacora.html','bitacora'],['config','Configuración','configuracion.html','ajustes']]],
+      ['Administración', [['jerarquia','Cargos y aprobaciones','jerarquia.html','usuarios'],['catalogos','Catálogos','catalogos.html','catalogo'],['usuarios','Usuarios y perfiles','usuarios.html','escudo'],['bitacora','Bitácora de auditoría','bitacora.html','bitacora'],['config','Configuración','configuracion.html','ajustes']]],
     ],
     jefe: [
       ['General', [['portal','Mi portal','portal.html','persona']]],
-      ['Mi equipo', [['bandeja','Bandeja de aprobación','bandeja-jefatura.html','bandeja',7],['calendario','Calendario de vacaciones','calendario-equipo.html','calCheck'],['asistencia','Asistencia del equipo','asistencia.html','reloj'],['horas','Horas extras','horas-extras.html','horasExtra']]],
+      ['Mi equipo', [['bandeja','Bandeja de aprobación','bandeja-jefatura.html','bandeja',7],['calendario','Calendario de vacaciones','calendario-equipo.html','calCheck'],['asistencia','Asistencia del equipo','asistencia.html','reloj'],['inasistencias','Ausencias por justificar','inasistencias.html','alerta',2],['horas','Horas extras','horas-extras.html','horasExtra']]],
       ['Autoservicio', [['solicitud','Solicitar permiso','solicitud-permiso.html','documento'],['missol','Mis solicitudes','mis-solicitudes.html','lista'],['vacaciones','Mis vacaciones','vacaciones.html','calendario'],['retorno','Registrar retorno','retorno.html','retorno'],['rol','Mi rol de pagos','rol-pagos.html','billetera']]],
     ],
     emp: [
       ['General', [['portal','Mi portal','portal.html','persona']]],
       ['Solicitudes', [['solicitud','Solicitar permiso','solicitud-permiso.html','documento'],['missol','Mis solicitudes','mis-solicitudes.html','lista',2],['vacaciones','Mis vacaciones','vacaciones.html','calendario'],['retorno','Registrar retorno','retorno.html','retorno']]],
-      ['Mi información', [['miasis','Mi asistencia','mi-asistencia.html','reloj'],['rol','Mi rol de pagos','rol-pagos.html','billetera'],['ficha','Mi ficha personal','ficha.html','persona'],['vinculados','Mis vinculados','vinculados.html','enlace'],['patrimonio','Mi declaración patrimonial','patrimonio.html','casa']]],
+      ['Mi información', [['miasis','Mi asistencia','mi-asistencia.html','reloj',1],['rol','Mi rol de pagos','rol-pagos.html','billetera'],['ficha','Mi ficha personal','ficha.html','persona'],['vinculados','Mis vinculados','vinculados.html','enlace'],['patrimonio','Mi declaración patrimonial','patrimonio.html','casa']]],
     ],
   };
 
@@ -130,7 +130,7 @@
           <span><span class="t1">COOPERATIVA DE AHORRO Y CRÉDITO</span><br><span class="t2">TULCÁN LTDA.</span></span></a>
         <div class="sys"><span>SITH · TALENTO HUMANO</span><span class="role">${R.perfil}</span></div>
         <nav class="nav">${groups}</nav>
-        <div class="sb-foot"><span>SITH v1.0 · ISO 9001</span><a href="login.html">${svg('salir')}Salir</a></div>
+        <div class="sb-foot"><span>SITH v2.0 · ISO 9001</span><a href="login.html">${svg('salir')}Salir</a></div>
       </aside>
       <div class="main">
         <header class="topbar">
@@ -192,7 +192,7 @@
       else if (ch && ch.parentElement.dataset.multi) ch.classList.toggle('on');
       const sg = t.closest('.seg button'); if (sg) { [...sg.parentElement.children].forEach(x => x.classList.toggle('on', x === sg)); const tgt = sg.dataset.show; if (tgt) { (sg.dataset.hide || '').split(',').forEach(h => h && document.querySelectorAll(h).forEach(n => n.style.display = 'none')); document.querySelectorAll(tgt).forEach(n => n.style.display = ''); } }
       const sw = t.closest('.switch'); if (sw) sw.classList.toggle('on');
-      const mo = t.closest('[data-modal]'); if (mo) { e.preventDefault(); document.getElementById(mo.dataset.modal).classList.add('open'); return; }
+      const mo = t.closest('[data-modal]'); if (mo) { e.preventDefault(); const pm = mo.closest('.modal-bg'); if (pm) pm.classList.remove('open'); document.getElementById(mo.dataset.modal).classList.add('open'); return; }
       if (t.closest('[data-close]') || t.classList.contains('modal-bg')) { const m = t.closest('.modal-bg') || t; m.classList.remove('open'); }
       const ts = t.closest('[data-toast]'); if (ts) { e.preventDefault(); toast(ts.dataset.toast); const m = ts.closest('.modal-bg'); if (m) m.classList.remove('open'); }
       const hr = t.closest('[data-href]'); if (hr && !t.closest('button,a,input,.act')) location.href = hr.dataset.href;
@@ -202,8 +202,25 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.modal-bg.open').forEach(m => m.classList.remove('open')); });
   }
 
+  const AVISO = {
+    th:  ['Pendientes de Talento Humano', [['bandeja','<b>5 solicitudes</b> aprobadas por vencimiento para revisar','permisos.html'],['alerta','<b>4 marcas omitidas</b> sin justificar · cierre de hoy','inasistencias.html'],['horasExtra','<b>3 horas extra</b> aprobadas por jefes, esperan tu aprobación','horas-extras.html'],['pulso','<b>1 reloj biométrico</b> sin conexión (Agencia Huaca)','biometricos.html']]],
+    jefe:['Tienes pendientes de tu equipo', [['bandeja','<b>7 solicitudes</b> por aprobar · 2 vencen hoy','bandeja-jefatura.html'],['alerta','<b>2 ausencias</b> por justificar (plazo 48 h)','inasistencias.html']]],
+    emp: ['Tienes pendientes', [['alerta','<b>Marca omitida</b> el 12/11 · justifícala hasta las 12:00','mi-asistencia.html'],['lista','<b>1 solicitud</b> esperando respuesta de tu jefe','mis-solicitudes.html']]],
+  };
+  function avisoInicio() {
+    const role = getRole();
+    if (document.body.dataset.shell === 'none' || ROLES[role].home.replace('.html','') !== location.pathname.split('/').pop().replace('.html','')) return;
+    if (sessionStorage.getItem('sith-aviso-' + role)) return;
+    sessionStorage.setItem('sith-aviso-' + role, '1');
+    const [tt, items] = AVISO[role];
+    const m = document.createElement('div'); m.className = 'modal-bg open'; m.id = 'm-aviso';
+    m.innerHTML = `<div class="modal sm"><div class="modal-h"><h2>${tt}</h2><button data-close class="act">${svg('cerrar')}</button></div><div class="modal-b">${items.map(([ic, tx, h]) => `<a class="list-item" href="${h}"><span class="ic-box warn">${svg(ic)}</span><div class="f1">${tx}</div>${svg('chevronR')}</a>`).join('')}</div><div class="modal-f"><button class="btn pri" data-close>Entendido</button></div></div>`;
+    document.body.appendChild(m);
+  }
+
   buildShell();
   hydrateIcons();
   bind();
+  avisoInicio();
   window.SITH.hydrateIcons = hydrateIcons;
 })();
